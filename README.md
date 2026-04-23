@@ -140,7 +140,7 @@ src/main/java/.../
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/spring-data-jpa-relationship-challenges.git
+git clone https://github.com/danielsismer/spring-data-jpa-relationship-challenges.git
 ```
 
 2. Open the desired exercise folder in your IDE.
