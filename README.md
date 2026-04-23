@@ -25,11 +25,11 @@ The goal of this repository is to practice relational modeling with JPA in a han
 
 ```text
 .
-├── exercise-01-person-document/
-├── exercise-02-employee-address/
-├── exercise-03-student-course/
-├── exercise-04-playlist-song/
-├── exercise-05-library-system/
+├── biblioteca
+├── cursoaluno
+├── funcionarioendereco
+├── musicaplaylist
+├── pessoadocumento
 └── README.md
 ```
 
